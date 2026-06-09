@@ -15,8 +15,8 @@
         "email": "dev@andofoods.co"
       },
       "category": "design",
-      "source": ".",
-      "homepage": "https://github.com/andofoods/ando-brand"
+      "source": "directory",
+      "homepage": "https://github.com/devAtAndo/ando-brand"
     }
   ]
 }

@@ -29,7 +29,7 @@ If `claude` runs, you're ready. Press `Ctrl + C` to exit, or keep the session op
 Inside a running Claude Code session, type these two commands, one at a time, and press Enter after each:
 
 ```
-/plugin marketplace add andofoods/ando-brand
+/plugin marketplace add devAtAndo/ando-brand
 ```
 
 ```
@@ -37,8 +37,6 @@ Inside a running Claude Code session, type these two commands, one at a time, an
 ```
 
 That's it. You should see a confirmation that the plugin is installed and enabled.
-
-> **Note:** Replace `andofoods/ando-brand` with the actual GitHub `owner/repo` path where this lives if it's hosted somewhere else.
 
 ---
 
@@ -86,7 +84,7 @@ The plugin triggers automatically — Claude reads the spec, uses the bundled as
 - **Logo:** Italic, high-contrast wordmark. Always use the SVG, never recreate as text.
 - **Color:** Ando Red `#D82B1F` is primary. Ebony, Saffron, Kheer, Tang, Cloud round out the palette.
 - **Type:** Plus Jakarta Sans, every weight. No substitutions.
-- **Design principles:** Minimalism, restraint with color, light/clean headers, hierarchy through type scale, vector-first, Africa-built confidence.
+- **Design principles:** Minimalism, restraint with color, light/clean headers, hierarchy through scale + weight, vector-first, real photography over stock, Africa-built confidence.
 
 ---
 
