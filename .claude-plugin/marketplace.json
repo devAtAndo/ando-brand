@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ando-brand",
+  "description": "Marketplace for the Ando brand & design system plugin.",
+  "owner": {
+    "name": "Ando Foods",
+    "email": "dev@andofoods.co"
+  },
+  "plugins": [
+    {
+      "name": "ando-brand",
+      "description": "Ando's brand and design system bundled as skills — logos, Plus Jakarta Sans fonts, color palette, and design rules.",
+      "author": {
+        "name": "Ando Foods",
+        "email": "dev@andofoods.co"
+      },
+      "category": "design",
+      "source": ".",
+      "homepage": "https://github.com/andofoods/ando-brand"
+    }
+  ]
+}

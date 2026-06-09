@@ -1,0 +1,26 @@
+Copyright (c) 2026 Ando Foods Ltd.
+
+The Ando wordmark, logo files, brand color palette, design rules, and
+"Ando" name (collectively, the "Ando Brand Assets") are proprietary
+to Ando Foods Ltd. and are provided in this repository solely for use
+by Ando employees, contractors, and partners producing materials on
+behalf of Ando.
+
+You MAY:
+  - Install and use this plugin to produce Ando-branded work as an
+    Ando employee, contractor, or authorized partner.
+  - Reference the assets in deliverables created for Ando.
+
+You MAY NOT:
+  - Use the Ando Brand Assets in materials not produced for Ando.
+  - Redistribute the Ando Brand Assets outside of Ando channels.
+  - Modify the logo, wordmark, or color palette and present the result
+    as the Ando brand.
+
+The "Plus Jakarta Sans" font bundled under
+`skills/ando-brand/assets/fonts/plus-jakarta-sans/` is licensed under
+the SIL Open Font License v1.1 by its respective authors and is
+included here for convenience. See https://github.com/tokotype/PlusJakartaSans
+for the upstream license text.
+
+For permissions or questions, contact: dev@andofoods.co

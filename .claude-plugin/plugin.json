@@ -1,0 +1,11 @@
+{
+  "name": "ando-brand",
+  "version": "1.0.0",
+  "description": "Ando's brand and design system bundled as skills — logos, Plus Jakarta Sans fonts, color palette, and design rules.",
+  "author": {
+    "name": "Ando Foods",
+    "email": "dev@andofoods.co"
+  },
+  "homepage": "https://github.com/andofoods/ando-brand",
+  "keywords": ["ando", "brand", "design-system", "skills"]
+}
