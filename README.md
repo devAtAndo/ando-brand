@@ -1,18 +1,35 @@
-# Ando Brand — Claude Code Plugin
+# Ando Brand — Claude Plugin
 
-The Ando brand and design system, bundled as a Claude Code plugin. Once installed, Claude has the official Ando logos, Plus Jakarta Sans fonts, color palette, and design rules built in — no folder management, no broken paths, no asking "do you have the brand files?"
+The Ando brand and design system, bundled as a Claude plugin. Once installed, Claude has the official Ando logos, Plus Jakarta Sans fonts, color palette, and design rules built in — no folder management, no broken paths, no asking "do you have the brand files?"
+
+Works with both the **Claude desktop app** (recommended for most people) and **Claude Code** (the terminal tool).
 
 ---
 
 ## Who this is for
 
-Anyone at Ando who uses Claude Code — designers, marketers, ops, engineers — and wants Claude to produce on-brand work without copying files around.
+Anyone at Ando who uses Claude — designers, marketers, ops, engineers — and wants Claude to produce on-brand work without copying files around.
 
-**You do not need to be technical.** If you can copy and paste two commands into a terminal, you can install this.
+**You do not need to be technical.** Pick the path that matches how you use Claude:
+
+- **Claude desktop app →** download one file and click install. See *Install — Desktop app* below.
+- **Claude Code (terminal) →** paste two commands. See *Install — Claude Code* below.
 
 ---
 
-## Step 1 — Install Claude Code (skip if you already have it)
+## Install — Desktop app (recommended)
+
+1. Download **[`ando-brand.plugin`](ando-brand.plugin)** from this repo (open the file and click **Download**, or grab it from a release).
+2. Open the Claude desktop app.
+3. Drag `ando-brand.plugin` into a chat (or attach it), then press the **install / accept** button that appears on the file card.
+
+That's it — both skills and all brand assets are now built in. Skills activate in **new** chats after installing. Skip to *Check it works*.
+
+---
+
+## Install — Claude Code
+
+### Step 1 — Install Claude Code (skip if you already have it)
 
 If you've never used Claude Code before, install it first:
 
@@ -24,7 +41,7 @@ If `claude` runs, you're ready. Press `Ctrl + C` to exit, or keep the session op
 
 ---
 
-## Step 2 — Install the Ando brand plugin
+### Step 2 — Install the Ando brand plugin
 
 Inside a running Claude Code session, type these two commands, one at a time, and press Enter after each:
 
@@ -40,15 +57,15 @@ That's it. You should see a confirmation that the plugin is installed and enable
 
 ---
 
-## Step 3 — Check it works
+## Check it works
 
-Still inside Claude Code, ask:
+In a **new** chat (desktop app) or Claude Code session, ask:
 
 > What's the Ando brand color for buttons?
 
 Claude should respond with `Ando Red #D82B1F` (and probably tell you about the rest of the palette). If it does, the plugin is working.
 
-You can also run `/plugin` to see `ando-brand` listed as enabled.
+In Claude Code you can also run `/plugin` to see `ando-brand` listed as enabled.
 
 ---
 
@@ -132,7 +149,11 @@ To update assets or rules:
 2. Edit `skills/ando-brand/references/full-design-spec.md` for deeper reference content.
 3. Replace files in `skills/ando-brand/assets/` to swap logos, fonts, or palette refs.
 4. Bump `version` in `.claude-plugin/plugin.json` (semver).
-5. Commit and push to `main`. Users get the update via `/plugin marketplace update ando-brand`.
+5. Rebuild the desktop `.plugin` bundle so it stays in sync with the repo:
+   ```
+   zip -r ando-brand.plugin . -x "*.DS_Store" -x "./.git/*" -x "./.gitignore" -x "./ando-brand.plugin"
+   ```
+6. Commit and push to `main`. Claude Code users get the update via `/plugin marketplace update ando-brand`; desktop users re-download `ando-brand.plugin`.
 
 ### Repo layout
 
@@ -151,6 +172,7 @@ ando-brand/
 │   │       └── palette-refs/
 │   └── apply-ando-brand/   # action skill
 │       └── SKILL.md
+├── ando-brand.plugin       # packaged bundle for the Claude desktop app
 ├── LICENSE
 └── README.md
 ```
