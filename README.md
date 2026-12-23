@@ -12,8 +12,8 @@ Anyone at Ando who uses Claude — designers, marketers, ops, engineers — and 
 
 **You do not need to be technical.** Pick the path that matches how you use Claude:
 
-- **Claude desktop app →** download one file and click install. See *Install — Desktop app* below.
-- **Claude Code (terminal) →** paste two commands. See *Install — Claude Code* below.
+- **Claude desktop app →** download one file and click install. See _Install — Desktop app_ below.
+- **Claude Code (terminal) →** paste two commands. See _Install — Claude Code_ below.
 
 ---
 
@@ -23,7 +23,7 @@ Anyone at Ando who uses Claude — designers, marketers, ops, engineers — and 
 2. Open the Claude desktop app.
 3. Drag `ando-brand.plugin` into a chat (or attach it), then press the **install / accept** button that appears on the file card.
 
-That's it — both skills and all brand assets are now built in. Skills activate in **new** chats after installing. Skip to *Check it works*.
+That's it — both skills and all brand assets are now built in. Skills activate in **new** chats after installing. Skip to _Check it works_.
 
 ---
 
@@ -73,30 +73,30 @@ In Claude Code you can also run `/plugin` to see `ando-brand` listed as enabled.
 
 Once installed, no setup is needed. Just ask Claude things like:
 
+- "Make a landscape PDF report from these notes in Ando branding."
 - "Make this proposal on-brand."
-- "Build a one-pager for the Kigali launch using Ando branding."
-- "Rebrand this PDF to Ando."
 - "Design a social card for our new menu launch."
-- "What's our brand color for buttons?"
+- "Turn this spreadsheet into an Ando dashboard."
+- "Which red do we use for buttons?"
 
-The plugin triggers automatically — Claude reads the spec, uses the bundled assets, applies the rules.
+## What you get
 
----
+- **Decks and PDFs:** landscape pages, a solid red cover, serif titles and boxes with a solid shadow.
+- **Documents, social posts and dashboards:** clean white or red layouts in our main font.
+- **Logo:** the real Ando logo in red, black, white and cream (Kheer).
+- **Colours:** Ando Red, Ebony, Saffron, Kheer, Tang and Cloud.
+- **Fonts:** Plus Jakarta Sans for text and numbers. Instrument Serif for titles in decks and branded PDFs.
 
 ## What's inside
 
-**Skills**
-- `ando-brand` — the full design system. Loads automatically when you're working on anything Ando-branded.
-- `apply-ando-brand` — action skill. Use when you have an existing file you want rebranded to Ando.
+- **ando-brand:** the design system. Claude loads it when you work on anything for Ando.
+- **apply-ando-brand:** restyles a file you already have. It changes the look and leaves your words and numbers alone.
 
-**Assets**
-- Logos (red SVG, black/white/kheer PNG variants)
-- Plus Jakarta Sans (5 weights: Light, Regular, Medium, Bold, ExtraBold)
-- Visual reference images (primary + secondary palettes, typography, logo rules)
+## Before you share
 
----
+Check the numbers and names yourself. The plugin takes care of the look, not the facts.
 
-## What's in the brand
+Questions about the brand: hr@andofoods.co
 
 - **Logo:** Italic, high-contrast wordmark. Always use the SVG, never recreate as text.
 - **Color:** Ando Red `#D82B1F` is primary. Ebony, Saffron, Kheer, Tang, Cloud round out the palette.
@@ -115,11 +115,13 @@ Restart Claude Code (close the terminal session and run `claude` again). Plugins
 
 **Claude says it can't find the logo or fonts**
 The plugin uses `${CLAUDE_PLUGIN_ROOT}` to resolve assets at runtime. If something looks broken, run `/plugin` to confirm `ando-brand` is enabled. If it isn't, run:
+
 ```
 /plugin install ando-brand@ando-brand
 ```
 
 **I want to uninstall it**
+
 ```
 /plugin uninstall ando-brand@ando-brand
 ```
@@ -182,3 +184,4 @@ ando-brand/
 ## Contact
 
 For brand questions or plugin issues: **dev@andofoods.co**
+Hosting and updating this plugin: see `MAINTAINERS.md`.
